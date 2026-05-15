@@ -21,6 +21,13 @@ export default defineNuxtConfig({
       { code: 'en', iso: 'en-US', file: 'en.json' }
     ],
     langDir: 'locales/',
-    strategy: 'prefix_except_default'
+    strategy: 'prefix_except_default',
+    detectBrowserLanguage: {
+      useCookie: true,
+      cookieKey: 'i18n_redirected',
+      fallbackLocale: 'pt',
+      redirectOn: 'root',    
+      alwaysRedirect: false 
+    },
   }
 })
