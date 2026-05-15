@@ -1,6 +1,7 @@
 <template>
   <div id="app" class="">
     <Header />
+    <TranslateButton />
     <NuxtPage />
   </div>
 </template>

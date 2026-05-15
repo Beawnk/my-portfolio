@@ -1,0 +1,32 @@
+{
+  "home": {
+    "welcome": "Portfolio",
+    "description": "Front-end developer with experience in creating modern, responsive interfaces focused on usability."
+  },
+  "header": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "about": {
+    "title": "About Me",
+    "timeline": "My Journey"
+  },
+  "skills": {
+    "title": "Skills"
+  },
+  "projects": {
+    "title": "Projects"
+  },
+  "contact": {
+    "title": "Contact",
+    "cardTitle": "Contact me",
+    "cardDescription": "I'll be happy to answer your message.",
+    "inputName": "Name",
+    "inputEmail": "Email",
+    "inputMessage": "Message",
+    "buttonSend": "Send"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "home": {
+    "welcome": "Portfólio",
+    "description": "Desenvolvedora Front-end com experiência na criação de interfaces modernas, responsivas e focadas na usabilidade."
+  },
+  "header": {
+    "home": "Início",
+    "about": "Sobre",
+    "skills": "Competências",
+    "projects": "Projetos",
+    "contact": "Contato"
+  },
+  "about": {
+    "title": "Sobre mim",
+    "timeline": "Minha trajetória"
+  },
+  "skills": {
+    "title": "Competências"
+  },
+  "projects": {
+    "title": "Projetos"
+  },
+  "contact": {
+    "title": "Contato",
+    "cardTitle": "Entre em contato",
+    "cardDescription": "Ficarei feliz em responder sua mensagem.",
+    "inputName": "Nome",
+    "inputEmail": "Email",
+    "inputMessage": "Mensagem",
+    "buttonSend": "Enviar"
+  }
+}

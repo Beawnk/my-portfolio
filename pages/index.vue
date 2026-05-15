@@ -3,8 +3,8 @@
     <div class="grid">
         <div class="media-kit item fade-in-on-scroll" style="--animation-delay: 0.1s;">
             <h3>Bianca Sineleck</h3>
-            <h1>Portfólio</h1>
-            <p>Desenvolvedora Front-end com experiência na criação de interfaces modernas, responsivas e focadas na usabilidade.</p>
+            <h1>{{ t('home.welcome') }}</h1>
+            <p>{{ t('home.description') }}</p>
         </div>
         <div class="picture item fade-in-on-scroll" style="--animation-delay: 0.3s;">
             <img src="/assets/images/perfil.jpg" alt="photo">
@@ -19,6 +19,7 @@
 </template>
 
 <script setup>
+const { t } = useI18n()
 useAnimateOnScroll('.fade-in-on-scroll');
 </script>
 

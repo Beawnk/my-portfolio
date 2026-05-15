@@ -1,7 +1,7 @@
 <template>
   <section id="tech" class="container">
     <div class="fade-in-on-scroll" style="--animation-delay: 0.1s;">
-        <h3>Competências</h3>
+        <h3>{{ t('skills.title') }}</h3>
     </div>
     <div class="tech-grid">
         <div v-for="(tech, index) in techs"
@@ -20,6 +20,8 @@
 
 <script setup>
 import techData from '@/data/tech.json';
+
+const { t } = useI18n()
 
 const techs = ref(techData);
 

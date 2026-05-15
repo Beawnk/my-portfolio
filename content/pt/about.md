@@ -1,6 +1,6 @@
 ---
 title: Sobre mim
-image: images/perfil2.jpg
+image: /images/perfil2.jpg
 
 
 intro:
@@ -30,6 +30,6 @@ timeline:
   - year: "2024"
     text: Decidi fazer uma pausa para focar na minha especialização. Nesse tempo, aprofundei meus estudos em JavaScript moderno e me dediquei ao ecossistema Vue.js, preparando-me para novos desafios na área.
 
-  - year: "2025"
+  - year: "2026"
     text: Hoje, busco uma nova oportunidade para aplicar minha experiência e colaborar em projetos desafiadores. Estou sempre aprendendo e pronta para contribuir na criação de ótimas experiências digitais.
 ---

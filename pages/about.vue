@@ -30,7 +30,7 @@
 
     <div class="timeline">
       <div class="fade-in-on-scroll" style="--animation-delay: 0.5s;">
-        <h3>Minha trajetória</h3>
+        <h3>{{ t('about.timeline') }}</h3>
       </div>
 
       <div class="timeline-container">
@@ -52,7 +52,15 @@
 </template>
 
 <script setup>
-const { data: about } = await useAsyncData(() => queryCollection('content').path('/about').first())
+const { t, locale, setLocale, locales } = useI18n()
+
+const { data: about } = await useAsyncData(
+    () => `about-${locale.value}`, 
+    () => queryCollection('content').path(`/${locale.value}/about`).first(),
+    {
+    watch: [locale]
+    }
+)
 
 useAnimateOnScroll('.fade-in-on-scroll');
 </script>

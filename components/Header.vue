@@ -7,11 +7,11 @@
             <span></span>
         </div>
         <ul>
-            <li><NuxtLink to="/">Início</NuxtLink></li>
-            <li><NuxtLink to="/about">Sobre</NuxtLink></li>
-            <li><NuxtLink to="/tech">Competências</NuxtLink></li>
-            <li><NuxtLink to="/projects">Projetos</NuxtLink></li>
-            <li><NuxtLink to="/contact">Contato</NuxtLink></li>
+            <li><NuxtLink :to="localePath('index')">{{ t('header.home') }}</NuxtLink></li>
+            <li><NuxtLink :to="localePath('about')">{{ t('header.about') }}</NuxtLink></li>
+            <li><NuxtLink :to="localePath('tech')">{{ t('header.skills') }}</NuxtLink></li>
+            <li><NuxtLink :to="localePath('projects')">{{ t('header.projects') }}</NuxtLink></li>
+            <li><NuxtLink :to="localePath('contact')">{{ t('header.contact') }}</NuxtLink></li>
         </ul>
     </div>
   </div>
@@ -19,6 +19,10 @@
 
 <script setup>
 import { useTemplateRef } from 'vue'
+
+const { t } = useI18n()
+
+const localePath = useLocalePath()
 
 const menuOpen = ref(false);
 

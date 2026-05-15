@@ -1,11 +1,11 @@
 <template>
   <section id="projects" class="container">
     <div class="fade-in-on-scroll" style="--animation-delay: 0.1s;">
-        <h3>Projetos</h3>
+        <h3>{{ t('projects.title') }}</h3>
     </div>
 
     <div class="projects-grid">
-        <a v-for="(project, index) in projects"
+        <a v-for="(project, index) in projects.meta.projectsData"
            :key="project.id"
            :href="project.projectUrl"
            target="_blank"
@@ -27,8 +27,15 @@
 </template>
 
 <script setup>
-import projectsData from '@/data/projects.json';
-const projects = ref(projectsData);
+const { t, locale } = useI18n()
+
+const { data: projects } = await useAsyncData(
+    () => `projects-${locale.value}`, 
+    () => queryCollection('content').path(`/${locale.value}/projects`).first(),
+    {
+    watch: [locale]
+    }
+)
 
 useAnimateOnScroll('.fade-in-on-scroll');
 </script>
