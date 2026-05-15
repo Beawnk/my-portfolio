@@ -20,6 +20,9 @@ export default defineNuxtConfig({
       { code: 'pt', iso: 'pt-BR', file: 'pt.json' },
       { code: 'en', iso: 'en-US', file: 'en.json' }
     ],
+    experimental: {
+      preload: true
+    },
     langDir: 'locales/',
     strategy: 'prefix_except_default',
     detectBrowserLanguage: {
