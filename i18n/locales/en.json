@@ -1,14 +1,21 @@
 {
   "home": {
     "welcome": "Portfolio",
-    "description": "Front-end developer with experience in creating modern, responsive interfaces focused on usability."
+    "description": "Front-end developer with experience in creating modern, responsive interfaces focused on usability.",
+    "photoAlt": "Photo of Bianca Sineleck"
   },
   "header": {
     "home": "Home",
     "about": "About",
     "skills": "Skills",
     "projects": "Projects",
-    "contact": "Contact"
+    "contact": "Contact",
+    "nav": "Main menu",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "language": {
+    "switch": "Switch language to Portuguese"
   },
   "about": {
     "title": "About Me",
@@ -28,5 +35,27 @@
     "inputEmail": "Email",
     "inputMessage": "Message",
     "buttonSend": "Send"
+  },
+  "seo": {
+    "home": {
+      "title": "Front-end Developer",
+      "description": "Portfolio of Bianca Sineleck, a front-end developer who builds modern, responsive and accessible interfaces with Vue.js and Nuxt."
+    },
+    "about": {
+      "title": "About me",
+      "description": "Meet Bianca Sineleck, front-end developer: background, education and way of working."
+    },
+    "skills": {
+      "title": "Skills",
+      "description": "Technologies Bianca Sineleck uses every day: Vue.js, Nuxt, JavaScript, HTML, CSS and Sass."
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Front-end projects by Bianca Sineleck: e-commerce sites, web apps and games built with Vue.js, Supabase and JavaScript."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "Get in touch with Bianca Sineleck via LinkedIn, GitHub, email, WhatsApp or the contact form."
+    }
   }
 }

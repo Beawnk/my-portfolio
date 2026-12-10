@@ -1,4 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+const siteUrl = 'https://biancasineleck.vercel.app'
+
 export default defineNuxtConfig({
   compatibilityDate: '2025-05-15',
   devtools: { enabled: true },
@@ -14,11 +16,18 @@ export default defineNuxtConfig({
     '@nuxtjs/i18n',
   ],
 
+  runtimeConfig: {
+    public: {
+      siteUrl,
+    },
+  },
+
   i18n: {
+    baseUrl: siteUrl,
     defaultLocale: 'pt',
     locales: [
-      { code: 'pt', iso: 'pt-BR', file: 'pt.json' },
-      { code: 'en', iso: 'en-US', file: 'en.json' }
+      { code: 'pt', language: 'pt-BR', file: 'pt.json' },
+      { code: 'en', language: 'en-US', file: 'en.json' }
     ],
     experimental: {
       preload: true

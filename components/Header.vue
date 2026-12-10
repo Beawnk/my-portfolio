@@ -1,20 +1,27 @@
 <template>
-  <div class="header" :class="{ 'open': menuOpen }" @click="menuOpen = !menuOpen" ref="header">
-    <div class="container">
-        <div class="menu-btn">
+  <header class="header" :class="{ 'open': menuOpen }" ref="header">
+    <nav class="container" :aria-label="t('header.nav')">
+        <button
+            type="button"
+            class="menu-btn"
+            :aria-label="menuOpen ? t('header.closeMenu') : t('header.openMenu')"
+            :aria-expanded="menuOpen"
+            aria-controls="main-menu"
+            @click="menuOpen = !menuOpen"
+        >
             <span></span>
             <span></span>
             <span></span>
-        </div>
-        <ul>
+        </button>
+        <ul id="main-menu" @click="menuOpen = false">
             <li><NuxtLink :to="localePath('index')">{{ t('header.home') }}</NuxtLink></li>
             <li><NuxtLink :to="localePath('about')">{{ t('header.about') }}</NuxtLink></li>
             <li><NuxtLink :to="localePath('tech')">{{ t('header.skills') }}</NuxtLink></li>
             <li><NuxtLink :to="localePath('projects')">{{ t('header.projects') }}</NuxtLink></li>
             <li><NuxtLink :to="localePath('contact')">{{ t('header.contact') }}</NuxtLink></li>
         </ul>
-    </div>
-  </div>
+    </nav>
+  </header>
 </template>
 
 <script setup>
@@ -57,6 +64,7 @@ onClickOutside(header, () => {
             @include v.media('765px') {
                 top: calc(100% + 10px);
                 opacity: 1;
+                visibility: visible;
             }
         }
     }
@@ -74,6 +82,9 @@ onClickOutside(header, () => {
             align-items: center;
             cursor: pointer;
             padding: 10px;
+            width: 100%;
+            background: none;
+            border: none;
 
             @include v.media('765px') {
                 display: flex;
@@ -105,6 +116,8 @@ onClickOutside(header, () => {
                 position: absolute;
                 top: -1000px;
                 opacity: 0;
+                // hidden menu also leaves the Tab order, not just the screen
+                visibility: hidden;
                 left: 0;
                 background-color: var(--dark-color);
                 width: 100%;

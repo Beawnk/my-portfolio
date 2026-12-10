@@ -1,11 +1,11 @@
 <template>
   <section id="contact" class="container">
     <div class="fade-in-on-scroll" style="--animation-delay: 0.1s;">
-        <h3>{{ t('contact.title') }}</h3>
+        <h1 class="h3">{{ t('contact.title') }}</h1>
     </div>
     <div class="contact-grid">
         <div class="contact-links card fade-in-on-scroll" style="--animation-delay: 0.2s;">
-            <h5>{{ t('contact.cardTitle') }}</h5>
+            <h2 class="h5">{{ t('contact.cardTitle') }}</h2>
             <p>{{ t('contact.cardDescription') }}</p>
             <div class="social-links">
                 <a href="https://www.linkedin.com/in/biancasineleck/" target="_blank" class="linkedin">
@@ -50,6 +50,7 @@
 </template>
 
 <script setup>
+usePageSeo('contact');
 useAnimateOnScroll('.fade-in-on-scroll');
 const { t } = useI18n()
 </script>
@@ -59,7 +60,7 @@ const { t } = useI18n()
 
 #contact {
 
-    h3 {
+    h1 {
         margin-bottom: 50px;
         text-align: center;
         color: var(--highlight-color-5);
@@ -103,7 +104,7 @@ const { t } = useI18n()
                 padding: 50px;
             }
 
-            h5 {
+            h2 {
                 color: var(--text-color);
                 margin-bottom: 20px;
             }

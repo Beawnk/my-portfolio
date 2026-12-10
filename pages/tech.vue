@@ -1,7 +1,7 @@
 <template>
   <section id="tech" class="container">
     <div class="fade-in-on-scroll" style="--animation-delay: 0.1s;">
-        <h3>{{ t('skills.title') }}</h3>
+        <h1 class="h3">{{ t('skills.title') }}</h1>
     </div>
     <div class="tech-grid">
         <div v-for="(tech, index) in techs"
@@ -12,7 +12,7 @@
             <div class="tech-image">
                 <img :src="tech.image" :alt="tech.title">
             </div>
-            <h4>{{ tech.title }}</h4>
+            <h2 class="h4">{{ tech.title }}</h2>
         </div>
     </div>
   </section>
@@ -25,6 +25,7 @@ const { t } = useI18n()
 
 const techs = ref(techData);
 
+usePageSeo('skills');
 useAnimateOnScroll('.fade-in-on-scroll');
 </script>
 
@@ -33,7 +34,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
 
 #tech {
 
-    h3 {
+    h1 {
         margin-bottom: 50px;
         text-align: center;
         color: var(--highlight-color-3);
@@ -89,7 +90,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 }
             }
 
-            h4 {
+            h2 {
                 font-size: var(--text-medium);
                 color: var(--text-color);
             }

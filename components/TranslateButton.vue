@@ -1,11 +1,16 @@
 <template>
-    <button class="btn" @click="setLocale(locale === 'pt' ? 'en' : 'pt')">
+    <button
+        type="button"
+        class="btn"
+        :aria-label="t('language.switch')"
+        @click="setLocale(locale === 'pt' ? 'en' : 'pt')"
+    >
         {{ locale === 'pt' ? 'EN' : 'PT' }}
     </button>
 </template>
 
 <script setup>
-const { locale, setLocale} = useI18n()
+const { t, locale, setLocale } = useI18n()
 </script>
 
 <style lang="scss" scoped>

@@ -1,10 +1,10 @@
 <template>
   <section id="projects" class="container">
     <div class="fade-in-on-scroll" style="--animation-delay: 0.1s;">
-        <h3>{{ t('projects.title') }}</h3>
+        <h1 class="h3">{{ t('projects.title') }}</h1>
     </div>
 
-    <div class="projects-grid">
+    <div v-if="projects" class="projects-grid">
         <a v-for="(project, index) in projects.meta.projectsData"
            :key="project.id"
            :href="project.projectUrl"
@@ -17,7 +17,7 @@
                 <img :src="project.imageUrl" :alt="project.title">
             </div>
             <div class="project-info">
-                <h4>{{ project.title }}</h4>
+                <h2 class="h4">{{ project.title }}</h2>
                 <p>{{ project.description }}</p>
                 <p class="tech">{{ project.tech }}</p>
             </div>
@@ -37,35 +37,16 @@ const { data: projects } = await useAsyncData(
     }
 )
 
+usePageSeo('projects');
 useAnimateOnScroll('.fade-in-on-scroll');
 </script>
 
 <style lang="scss" scoped>
 @use '@/assets/style/main.scss' as v;
 
-.fade-in-on-scroll.project-card {
-  opacity: 0;
-  transform: translateX(20px);
-  transition: opacity 0.6s ease-out, 
-              transform 0.6s ease-out, 
-              background-color 0.3s ease;
-              
-  transition-delay: var(--animation-delay, 0s);
-}
-
-.fade-in-on-scroll.is-visible {
-  opacity: 1;
-  transform: translateX(0);
-}
-
-.fade-in-on-scroll.has-animated {
-  transition-delay: 0s !important;
-}
-
-
 #projects {
     
-    h3 {
+    h1 {
         margin-bottom: 50px;
         text-align: center;
         color: var(--link-color);
@@ -99,7 +80,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
             &:hover {
                 transform: scale(1.03);
 
-                h4, p, .tech {
+                h2, p, .tech {
                     color: var(--background-color) !important;
                 }
             }
@@ -123,7 +104,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
 
             .project-info {
                 padding: 30px;
-                h4 {
+                h2 {
                     font-size: var(--text-medium);
                     margin-bottom: 10px;
                     transition: var(--transition);

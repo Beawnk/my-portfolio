@@ -2,15 +2,17 @@
   <section id="introduction" class="container">
     <div class="grid">
         <div class="media-kit item fade-in-on-scroll" style="--animation-delay: 0.1s;">
-            <h3>Bianca Sineleck</h3>
-            <h1>{{ t('home.welcome') }}</h1>
+            <h1>
+                <span class="h3 name">Bianca Sineleck</span>
+                <span class="h1 role">{{ t('home.welcome') }}</span>
+            </h1>
             <p>{{ t('home.description') }}</p>
         </div>
         <div class="picture item fade-in-on-scroll" style="--animation-delay: 0.3s;">
-            <img src="/assets/images/perfil.jpg" alt="photo">
+            <img src="/assets/images/perfil.jpg" :alt="t('home.photoAlt')">
         </div>
         <div class="emote item fade-in-on-scroll" style="--animation-delay: 0.5s;">
-            <img src="/assets/images/icons/waving-hand.png" alt="Waving hand">
+            <img src="/assets/images/icons/waving-hand.png" alt="">
         </div>
         <div class="color-1 item fade-in-on-scroll" style="--animation-delay: 0.7s;"></div>
         <div class="color-2 item fade-in-on-scroll" style="--animation-delay: 0.9s;"></div>
@@ -20,6 +22,7 @@
 
 <script setup>
 const { t } = useI18n()
+usePageSeo('home');
 useAnimateOnScroll('.fade-in-on-scroll');
 </script>
 
@@ -66,7 +69,15 @@ useAnimateOnScroll('.fade-in-on-scroll');
             grid-row: span 3 / span 3;
             grid-row-start: 1;
         }
-        h3 {
+        h1 {
+            margin-bottom: 70px;
+
+            @include v.media('700px') {
+                margin-bottom: 30px;
+            }
+        }
+        .name {
+            display: block;
             color: var(--highlight-color-3);
             margin-bottom: 60px;
 
@@ -74,12 +85,8 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 margin-bottom: 30px;
             }
         }
-        h1 {
-            margin-bottom: 70px;
-
-            @include v.media('700px') {
-                margin-bottom: 30px;
-            }
+        .role {
+            display: block;
         }
         p {
             font-size: var(--text-big);

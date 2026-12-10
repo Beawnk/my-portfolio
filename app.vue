@@ -7,7 +7,24 @@
 </template>
 
 <script setup>
+const { public: { siteUrl } } = useRuntimeConfig()
 
+// lang="pt-BR"/"en-US", canonical and hreflang links, og:locale
+const i18nHead = useLocaleHead()
+
+useHead(() => ({
+  htmlAttrs: { lang: i18nHead.value.htmlAttrs?.lang },
+  link: [...(i18nHead.value.link || [])],
+  meta: [...(i18nHead.value.meta || [])],
+}))
+
+useSeoMeta({
+  titleTemplate: (title) => (title ? `${title} | Bianca Sineleck` : 'Bianca Sineleck'),
+  ogSiteName: 'Bianca Sineleck',
+  ogType: 'website',
+  ogImage: `${siteUrl}/images/perfil2.jpg`,
+  twitterCard: 'summary',
+})
 </script>
 
 <style lang="scss">
@@ -30,6 +47,14 @@
   transition-delay: 0s !important;
 }
 
+// Content shows up at once, without sliding, for people who turned on "reduce motion"
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-on-scroll {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
 .btn {
   padding: 20px;
   border-radius: var(--border-radius);

@@ -93,6 +93,23 @@ h6 {
     font-size: var(--subtitle-small);
 }
 
+/* Heading look without the tag: <h1 class="h3"> is the page's main heading
+   with the size of an h3. The tag says the level, the class says the size. */
+.h1, .h2, .h3 {
+    font-family: var(--font-family-bold);
+}
+
+.h4, .h5, .h6 {
+    font-family: var(--font-family-semi-bold);
+}
+
+.h1 { font-size: var(--title-big); }
+.h2 { font-size: var(--title-medium); }
+.h3 { font-size: var(--title-small); }
+.h4 { font-size: var(--subtitle-big); }
+.h5 { font-size: var(--subtitle-medium); }
+.h6 { font-size: var(--subtitle-small); }
+
 a, span, p {
     font-family: var(--font-family-light);
 }
@@ -254,9 +271,9 @@ table {
         --subtitle-small: 18px;
 
         --text-big: 16px;
-        --text-medium: 14px;
-        --text-small: 12px;
-        --text-tiny: 10px;
+        --text-medium: 15px;
+        --text-small: 14px;
+        --text-tiny: 12px;
 
         --side: 40px;
         --section: 20px;

@@ -1,8 +1,8 @@
 <template>
-  <section id="about" class="container">
+  <section v-if="about" id="about" class="container">
     
     <div class="fade-in-on-scroll" style="--animation-delay: 0.1s;">
-      <h3>{{ about.title }}</h3>
+      <h1 class="h3">{{ about.title }}</h1>
       <ContentRenderer :value="about" />
     </div>
 
@@ -13,7 +13,7 @@
     <div class="grid">
       
       <div class="photo fade-in-on-scroll" style="--animation-delay: 0.3s;">
-        <img :src="about.meta.image" alt="">
+        <img :src="about.meta.image" :alt="t('home.photoAlt')">
       </div>
 
       <div class="card fade-in-on-scroll" style="--animation-delay: 0.4s;">
@@ -30,7 +30,7 @@
 
     <div class="timeline">
       <div class="fade-in-on-scroll" style="--animation-delay: 0.5s;">
-        <h3>{{ t('about.timeline') }}</h3>
+        <h2 class="h3">{{ t('about.timeline') }}</h2>
       </div>
 
       <div class="timeline-container">
@@ -41,7 +41,7 @@
           :style="`--animation-delay: ${0.6 + i * 0.1}s`"
         >
           <div class="timeline-content">
-            <h4>{{ item.year }}</h4>
+            <h3 class="h4">{{ item.year }}</h3>
             <p>{{ item.text }}</p>
           </div>
         </div>
@@ -62,6 +62,7 @@ const { data: about } = await useAsyncData(
     }
 )
 
+usePageSeo('about');
 useAnimateOnScroll('.fade-in-on-scroll');
 </script>
 
@@ -69,7 +70,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
 @use '@/assets/style/main.scss' as v;
 
 #about {
-    h3 {
+    h1, h2 {
         margin-bottom: 50px;
         text-align: center;
         color: var(--highlight-color-2);
@@ -234,7 +235,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
         position: relative;
         z-index: 2;
 
-        h4 {
+        h3 {
             color: var(--highlight-color-3);
             font-size: var(--text-large);
             margin-bottom: 10px;
