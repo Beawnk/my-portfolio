@@ -4,35 +4,36 @@ image: /images/perfil2.jpg
 
 
 intro:
-  - Oi! Me chamo <strong>Bianca Sineleck</strong> e sou desenvolvedora Front-End morando em Viamão (RS). Apesar de estar no sul do Brasil, tenho experiência trabalhando de forma remota, colaborando com pessoas e projetos de diferentes lugares.
-  - Sou apaixonada por tecnologia e sempre busco aprender algo novo. Me preocupo bastante com usabilidade, performance e escrever um código limpo e bem estruturado. Tenho experiência com sites de estilos variados, desde blogs e portfólios pessoais até sistemas mais complexos, como plataformas de e-commerce, e sempre tudo responsivo e acessível.
+  - Oi! Me chamo <strong>Bianca Sineleck</strong>, sou desenvolvedora Front-End e moro em Viamão (RS). Tenho cerca de 2 anos de experiência profissional, já trabalhei de forma remota e híbrida, e gosto muito de aprender coisas novas.
+  - Trabalho com HTML, CSS, JavaScript, Vue.js e Nuxt, e nos meus projetos mais recentes uso também Pinia, SCSS e Supabase. Já fiz sites institucionais, blogs e e-commerces a partir de layouts de design, e procuro sempre deixar o código limpo, organizado e responsivo.
 
 about:
-  - Mais do que apenas escrever código, me envolvo de verdade com cada projeto. Gosto de entender o contexto, conversar com quem está por trás da ideia e pensar em soluções que façam sentido para quem vai usar. Me preocupo com os pequenos detalhes, desde o comportamento de um botão até como a navegação flui, porque acredito que é isso que transforma uma interface comum em uma boa experiência. Para mim, desenvolvimento front-end é uma mistura de lógica, empatia e criatividade. E é esse equilíbrio que me motiva a continuar evoluindo como profissional.
-  - Nos meus momentos livres, gosto de ler, jogar videogame, aprender coisas novas (sempre tem alguma tecnologia ou conceito me chamando atenção!) e passar tempo com meus gatos, que vivem aparecendo enquanto trabalho.
+  - Tenho experiências profissionais das quais me orgulho, como o site da Simply Water, que desenvolvi sozinha do zero na Meeg Lab a partir do layout dos designers, e o site da Ninhos do Brasil, em que cuidei da manutenção e de novas funcionalidades. Lá também trabalhei em equipe, com sprints e dailies.
+  - Dos meus projetos pessoais, os que mais gosto são o IEmergency, meu TCC, um app pra registrar denúncias e pedir ajuda em emergências, e o Byte Shop, um e-commerce em que dá pra anunciar, comprar e avaliar vendedores. Os dois são em Vue e Supabase. No momento estou estudando TypeScript e React.
+  - Fora do computador, gosto de ler, jogar videogame e ficar com meus gatos, que vivem aparecendo enquanto eu trabalho.
 
 cta:
-  - Se você busca alguém comprometida, com sensibilidade estética e atenção aos detalhes, vai ser um prazer trabalhar junto!
+  - Estou procurando uma empresa pra fazer parte e crescer junto. Se quiser conversar, é só me chamar na página de contato.
 
 timeline:
   - year: "2018"
-    text: Concluí o Ensino Médio.
+    text: Terminei o ensino médio.
 
   - year: "2021"
-    text: Comecei a faculdade de Análise e Desenvolvimento de Sistemas e foquei meus estudos no desenvolvimento Front-End, uma área que rapidamente me cativou.
+    text: Comecei a faculdade de Análise e Desenvolvimento de Sistemas na UNINTER.
 
   - year: "2021"
-    text: Tive minha primeira experiência profissional como estagiária de Front-End na SXTECBR, onde trabalhei no desenvolvimento de sites comerciais e também tive a oportunidade de aprender sobre PHP, ganhando uma base de conhecimento em back-end.
+    text: Entrei como estagiária de desenvolvimento na SXTECBR, em trabalho remoto. Ajudei a fazer sites comerciais e sistemas web com PHP, MySQL, JavaScript, HTML e CSS.
 
   - year: "2022"
-    text: Após o estágio, fui contratada como Desenvolvedora Front-End Júnior. Foi um período de grande crescimento profissional, no qual desenvolvi projetos variados como blogs, e-commerces e sites institucionais.
+    text: Fui contratada como desenvolvedora Front-End na Meeg Lab, em Porto Alegre. Fiquei até 2024 fazendo blogs, e-commerces e sites institucionais com HTML, CSS, JavaScript, WordPress e Vue.js.
 
   - year: "2024"
-    text: Decidi fazer uma pausa para focar na minha especialização. Nesse tempo, aprofundei meus estudos em JavaScript moderno e me dediquei ao ecossistema Vue.js, preparando-me para novos desafios na área.
+    text: Saí da Meeg Lab pra focar nos estudos. Fiz os cursos de JavaScript Completo e de Sass da Origamid.
 
   - year: "2025"
-    text: Concluí a faculdade de Análise e Desenvolvimento de Sistemas em dezembro.
+    text: Fiz o curso de Vue.js da Origamid, desenvolvi o Byte Shop e o IEmergency, que foi meu TCC, e concluí a faculdade em dezembro.
 
   - year: "2026"
-    text: Hoje, busco uma nova oportunidade para aplicar minha experiência e colaborar em projetos desafiadores. Estou sempre aprendendo e pronta para contribuir na criação de ótimas experiências digitais.
+    text: Hoje estou procurando uma vaga de Front-End e também estou aberta a projetos freelance. No momento, estou estudando TypeScript e React.
 ---
