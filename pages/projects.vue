@@ -4,17 +4,18 @@
         <h1 class="h3">{{ t('projects.title') }}</h1>
     </div>
 
-    <div v-if="projects" class="projects-grid">
-        <a v-for="(project, index) in projects.meta.projectsData"
+    <div v-if="projectList.length" class="projects-grid">
+        <a v-for="(project, index) in projectList"
            :key="project.id"
            :href="project.projectUrl"
            target="_blank"
+           rel="noopener noreferrer"
            class="project-card fade-in-on-scroll"
            :class="project.className"
            :style="{ '--animation-delay': (index * 0.15 + 0.2) + 's' }">
 
             <div class="project-image">
-                <img :src="project.imageUrl" :alt="project.title">
+                <img :src="project.imageUrl" :alt="project.title" loading="lazy" decoding="async">
             </div>
             <div class="project-info">
                 <h2 class="h4">{{ project.title }}</h2>
@@ -27,15 +28,28 @@
 </template>
 
 <script setup>
+import projectsData from '@/data/projects.json';
+
 const { t, locale } = useI18n()
 
+// Translated title and description, from content/<locale>/projects.md
 const { data: projects } = await useAsyncData(
-    () => `projects-${locale.value}`, 
+    () => `projects-${locale.value}`,
     () => queryCollection('content').path(`/${locale.value}/projects`).first(),
     {
     watch: [locale]
     }
 )
+
+// Link, image, tech and layout live once in data/projects.json; the text comes
+// from the current language. A project without text in this language is skipped.
+const projectList = computed(() => {
+    const texts = projects.value?.meta.projectsData ?? []
+
+    return projectsData
+        .map(project => ({ ...project, ...texts.find(text => text.id === project.id) }))
+        .filter(project => project.title)
+})
 
 usePageSeo('projects');
 useAnimateOnScroll('.fade-in-on-scroll');

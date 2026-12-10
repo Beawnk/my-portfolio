@@ -23,7 +23,7 @@ import techData from '@/data/tech.json';
 
 const { t } = useI18n()
 
-const techs = ref(techData);
+const techs = techData;
 
 usePageSeo('skills');
 useAnimateOnScroll('.fade-in-on-scroll');

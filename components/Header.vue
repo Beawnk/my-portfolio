@@ -25,8 +25,6 @@
 </template>
 
 <script setup>
-import { useTemplateRef } from 'vue'
-
 const { t } = useI18n()
 
 const localePath = useLocalePath()

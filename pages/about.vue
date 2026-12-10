@@ -52,7 +52,7 @@
 </template>
 
 <script setup>
-const { t, locale, setLocale, locales } = useI18n()
+const { t, locale } = useI18n()
 
 const { data: about } = await useAsyncData(
     () => `about-${locale.value}`, 

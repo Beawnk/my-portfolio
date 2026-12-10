@@ -34,7 +34,10 @@
     "inputName": "Nome",
     "inputEmail": "Email",
     "inputMessage": "Mensagem",
-    "buttonSend": "Enviar"
+    "buttonSend": "Enviar",
+    "sending": "Enviando…",
+    "sent": "Mensagem enviada! Vou responder em breve.",
+    "error": "Não foi possível enviar agora. Tente de novo ou use um dos outros contatos desta página."
   },
   "seo": {
     "home": {

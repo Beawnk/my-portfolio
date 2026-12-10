@@ -4,7 +4,7 @@ image: /images/perfil2.jpg
 
 
 intro:
-  - Hi! My name is <strong>Bianca Sineleck</strong>, I'm 24 years old and I'm a Front-End developer living in Viamão (RS), Brazil. Although I'm in the south of Brazil, I work remotely, collaborating with people and projects from different places.
+  - Hi! My name is <strong>Bianca Sineleck</strong> and I'm a Front-End developer living in Viamão (RS), Brazil. Although I'm in the south of Brazil, I have experience working remotely, collaborating with people and projects from different places.
   - I'm passionate about technology and always seek to learn something new. I care a lot about usability, performance and writing clean, well-structured code. I have experience with sites of various styles, from blogs and personal portfolios to more complex systems, such as e-commerce platforms, and always ensure they are responsive and accessible.
 
 about:
@@ -19,7 +19,7 @@ timeline:
     text: Completed high school.
 
   - year: "2021"
-    text: Started my college degree in System Analysis and Development and focused my studies on Front-End development, an area that quickly captivated me.
+    text: Started my college degree in Systems Analysis and Development and focused my studies on Front-End development, an area that quickly captivated me.
 
   - year: "2021"
     text: I had my first professional experience as a Front-End intern at SXTECBR, where I worked on the development of commercial websites and also had the opportunity to learn about PHP, gaining a knowledge base in back-end.

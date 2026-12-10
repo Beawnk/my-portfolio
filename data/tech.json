@@ -28,5 +28,35 @@
         "id": 6,
         "title": "Nuxt.js",
         "image": "/images/tech/nuxt.svg"
+    },
+    {
+        "id": 7,
+        "title": "Pinia",
+        "image": "/images/tech/pinia.svg"
+    },
+    {
+        "id": 8,
+        "title": "Supabase",
+        "image": "/images/tech/supabase.svg"
+    },
+    {
+        "id": 9,
+        "title": "Vite",
+        "image": "/images/tech/vite.svg"
+    },
+    {
+        "id": 10,
+        "title": "Vitest",
+        "image": "/images/tech/vitest.svg"
+    },
+    {
+        "id": 11,
+        "title": "Git",
+        "image": "/images/tech/git.svg"
+    },
+    {
+        "id": 12,
+        "title": "GitHub Actions",
+        "image": "/images/tech/github-actions.svg"
     }
 ]

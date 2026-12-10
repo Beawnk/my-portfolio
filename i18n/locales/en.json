@@ -34,7 +34,10 @@
     "inputName": "Name",
     "inputEmail": "Email",
     "inputMessage": "Message",
-    "buttonSend": "Send"
+    "buttonSend": "Send",
+    "sending": "Sending…",
+    "sent": "Message sent! I will get back to you soon.",
+    "error": "The message could not be sent. Please try again or use one of the other contacts on this page."
   },
   "seo": {
     "home": {
