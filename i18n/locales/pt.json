@@ -2,7 +2,15 @@
   "home": {
     "welcome": "Portfólio",
     "description": "Desenvolvedora Front-end com experiência na criação de interfaces modernas, responsivas e focadas na usabilidade.",
-    "photoAlt": "Foto de Bianca Sineleck"
+    "photoAlt": "Foto de Bianca Sineleck",
+    "preview": {
+      "aboutLink": "Conhecer mais sobre mim",
+      "skillsLink": "Ver todas as competências",
+      "projectsLink": "Ver todos os projetos",
+      "contactTitle": "Vamos conversar?",
+      "contactText": "Estou em busca de uma nova oportunidade. Se quiser falar sobre uma vaga ou um projeto, me manda uma mensagem.",
+      "contactButton": "Mandar uma mensagem"
+    }
   },
   "header": {
     "home": "Início",

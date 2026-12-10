@@ -1,23 +1,31 @@
 <template>
-  <section id="introduction" class="container">
-    <div class="grid">
-        <div class="media-kit item fade-in-on-scroll" style="--animation-delay: 0.1s;">
-            <h1>
-                <span class="h3 name">Bianca Sineleck</span>
-                <span class="h1 role">{{ t('home.welcome') }}</span>
-            </h1>
-            <p>{{ t('home.description') }}</p>
-        </div>
-        <div class="picture item fade-in-on-scroll" style="--animation-delay: 0.3s;">
-            <img src="/images/perfil.jpg" :alt="t('home.photoAlt')">
-        </div>
-        <div class="emote item fade-in-on-scroll" style="--animation-delay: 0.5s;">
-            <img src="/images/icons/waving-hand.png" alt="">
-        </div>
-        <div class="color-1 item fade-in-on-scroll" style="--animation-delay: 0.7s;"></div>
-        <div class="color-2 item fade-in-on-scroll" style="--animation-delay: 0.9s;"></div>
-    </div>
-  </section>
+  <div class="home">
+    <section id="introduction" class="container">
+      <div class="grid">
+          <div class="media-kit item fade-in-on-scroll" style="--animation-delay: 0.1s;">
+              <h1>
+                  <span class="h3 name">Bianca Sineleck</span>
+                  <span class="h1 role">{{ t('home.welcome') }}</span>
+              </h1>
+              <p>{{ t('home.description') }}</p>
+          </div>
+          <div class="picture item fade-in-on-scroll" style="--animation-delay: 0.3s;">
+              <img src="/images/perfil.jpg" :alt="t('home.photoAlt')">
+          </div>
+          <div class="emote item fade-in-on-scroll" style="--animation-delay: 0.5s;">
+              <img src="/images/icons/waving-hand.png" alt="">
+          </div>
+          <div class="color-1 item fade-in-on-scroll" style="--animation-delay: 0.7s;"></div>
+          <div class="color-2 item fade-in-on-scroll" style="--animation-delay: 0.9s;"></div>
+      </div>
+    </section>
+
+    <!-- A preview of each page, in the order of the menu -->
+    <HomeAboutPreview />
+    <HomeSkillsPreview />
+    <HomeProjectsPreview />
+    <HomeContactPreview />
+  </div>
 </template>
 
 <script setup>

@@ -30,6 +30,9 @@ timeline:
   - year: "2024"
     text: I decided to take a break to focus on my studies. During this time, I deepened my studies in modern JavaScript and dedicated myself to the Vue.js ecosystem, preparing for new challenges in the field.
 
+  - year: "2025"
+    text: I graduated in Systems Analysis and Development in December.
+
   - year: "2026"
     text: Today, I'm looking for a new opportunity to apply my experience and collaborate on challenging projects. I'm always learning and ready to contribute to creating great digital experiences.
 ---

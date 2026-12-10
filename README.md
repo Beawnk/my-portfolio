@@ -8,7 +8,7 @@ Meu site pessoal de portfólio: quem sou, as tecnologias que uso, meus projetos 
 
 ## O que tem no site
 
-- **Início, Sobre, Competências, Projetos e Contato**, com animação de entrada ao rolar a página.
+- **Início, Sobre, Competências, Projetos e Contato**, com animação de entrada ao rolar a página. A home tem uma prévia de cada página (trecho do Sobre, competências e projetos em destaque, convite pro contato), montada com os mesmos dados das páginas.
 - **Tema claro e escuro**: na primeira visita segue o tema do sistema; um botão troca, e a escolha fica salva num cookie. O servidor já entrega a página no tema certo, sem piscar. As cores são variáveis por papel (`assets/style/theme.scss`), o contraste segue a WCAG AA nos dois temas (4,5:1 pra texto, 3:1 pra títulos grandes), e a regra "escolha salva, senão o sistema" é uma função pura testada com Vitest (`utils/theme.js`).
 - **Português e inglês**: o idioma é detectado pelo navegador na primeira visita, e um botão troca entre os dois. Cada idioma tem a sua URL (`/` e `/en`).
 - **Conteúdo em Markdown**: os textos do "Sobre" e a lista de projetos ficam em `content/pt` e `content/en`, separados do código.
@@ -30,13 +30,14 @@ Meu site pessoal de portfólio: quem sou, as tecnologias que uso, meus projetos 
 
 ```
 pages/            uma página por rota (index, about, tech, projects, contact)
-components/       Header (menu), ThemeButton (claro/escuro) e TranslateButton (idioma)
-composables/      useAnimateOnScroll (animação ao rolar), usePageSeo (título e descrição)
-                  e useTheme (escolha de tema no cookie)
-utils/theme.js    regra do tema, função pura testada em tests/theme.test.js
+components/       Header (menu), ThemeButton (claro/escuro), TranslateButton (idioma),
+                  SocialLinks (contatos) e home/ (as prévias da página inicial)
+composables/      useAnimateOnScroll (animação ao rolar), usePageSeo (título e descrição),
+                  useTheme (escolha de tema no cookie) e useProjects (projetos do idioma)
+utils/            regras em funções puras, testadas em tests/ (tema e junção dos projetos)
 content/pt|en/    textos do "Sobre" e lista de projetos
 i18n/locales/     textos curtos da interface em pt e en
-data/tech.json    lista de tecnologias da página Competências
+data/             tecnologias e dados comuns dos projetos (com os destaques da home)
 public/images/    fotos, prints dos projetos e ícones
 ```
 

@@ -28,28 +28,10 @@
 </template>
 
 <script setup>
-import projectsData from '@/data/projects.json';
+const { t } = useI18n()
 
-const { t, locale } = useI18n()
-
-// Translated title and description, from content/<locale>/projects.md
-const { data: projects } = await useAsyncData(
-    () => `projects-${locale.value}`,
-    () => queryCollection('content').path(`/${locale.value}/projects`).first(),
-    {
-    watch: [locale]
-    }
-)
-
-// Link, image, tech and layout live once in data/projects.json; the text comes
-// from the current language. A project without text in this language is skipped.
-const projectList = computed(() => {
-    const texts = projects.value?.meta.projectsData ?? []
-
-    return projectsData
-        .map(project => ({ ...project, ...texts.find(text => text.id === project.id) }))
-        .filter(project => project.title)
-})
+// Shared data (data/projects.json) + texts of the current language, see useProjects
+const { projects: projectList } = await useProjects()
 
 usePageSeo('projects');
 useAnimateOnScroll('.fade-in-on-scroll');

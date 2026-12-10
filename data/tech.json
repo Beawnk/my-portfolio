@@ -2,12 +2,14 @@
     {
         "id": 1,
         "title": "Vue.js",
-        "image": "/images/tech/vue.png"
+        "image": "/images/tech/vue.png",
+        "featured": true
     },
     {
         "id": 2,
         "title": "JavaScript",
-        "image": "/images/tech/javascript.svg"
+        "image": "/images/tech/javascript.svg",
+        "featured": true
     },
     {
         "id": 3,
@@ -22,22 +24,26 @@
     {
         "id": 5,
         "title": "SASS",
-        "image": "/images/tech/sass.png"
+        "image": "/images/tech/sass.png",
+        "featured": true
     },
     {
         "id": 6,
         "title": "Nuxt.js",
-        "image": "/images/tech/nuxt.svg"
+        "image": "/images/tech/nuxt.svg",
+        "featured": true
     },
     {
         "id": 7,
         "title": "Pinia",
-        "image": "/images/tech/pinia.svg"
+        "image": "/images/tech/pinia.svg",
+        "featured": true
     },
     {
         "id": 8,
         "title": "Supabase",
-        "image": "/images/tech/supabase.svg"
+        "image": "/images/tech/supabase.svg",
+        "featured": true
     },
     {
         "id": 9,

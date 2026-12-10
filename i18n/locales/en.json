@@ -2,7 +2,15 @@
   "home": {
     "welcome": "Portfolio",
     "description": "Front-end developer with experience in creating modern, responsive interfaces focused on usability.",
-    "photoAlt": "Photo of Bianca Sineleck"
+    "photoAlt": "Photo of Bianca Sineleck",
+    "preview": {
+      "aboutLink": "Get to know me",
+      "skillsLink": "See all skills",
+      "projectsLink": "See all projects",
+      "contactTitle": "Let’s talk!",
+      "contactText": "I’m looking for a new opportunity. If you’d like to talk about a job or a project, send me a message.",
+      "contactButton": "Send a message"
+    }
   },
   "header": {
     "home": "Home",

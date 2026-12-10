@@ -4,7 +4,8 @@
     "imageUrl": "/images/projects/byte-shop.jpg",
     "projectUrl": "https://byte-shop-phi.vercel.app/",
     "tech": "Vue.js, SASS, Supabase",
-    "className": "one type-3"
+    "className": "one type-3",
+    "featured": true
   },
   {
     "id": 2,
@@ -39,6 +40,7 @@
     "imageUrl": "/images/projects/webapp.jpg",
     "projectUrl": "https://iemergency-webapp-py29.vercel.app/",
     "tech": "Vue.js, SASS, Supabase",
-    "className": "six type-4"
+    "className": "six type-4",
+    "featured": true
   }
 ]
