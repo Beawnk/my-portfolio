@@ -9,6 +9,7 @@ export default defineNuxtConfig({
   },
   css: [
     '@/assets/style/main.css', // or .css
+    '@/assets/style/theme.scss',
   ],
   modules: [
     '@vueuse/nuxt',

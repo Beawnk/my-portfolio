@@ -63,7 +63,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
     h1 {
         margin-bottom: 50px;
         text-align: center;
-        color: var(--link-color);
+        color: var(--highlight-title-4);
     }
 
     .projects-grid {
@@ -89,13 +89,14 @@ useAnimateOnScroll('.fade-in-on-scroll');
             border-radius: var(--border-radius);
             overflow: hidden;
             background-color: var(--dark-color);
-            color: var(--light-color);
+            box-shadow: var(--card-shadow);
+            color: var(--text-color);
 
             &:hover {
                 transform: scale(1.03);
 
                 h2, p, .tech {
-                    color: var(--background-color) !important;
+                    color: var(--on-highlight-color) !important;
                 }
             }
 
@@ -220,7 +221,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 grid-area: 1 / 1 / 4 / 3;
 
                 .tech {
-                    color: var(--highlight-color-4);
+                    color: var(--highlight-text-4);
                 }
 
                 &:hover {
@@ -236,7 +237,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 grid-area: 4 / 1 / 5 / 3;
 
                 .tech {
-                    color: var(--highlight-color);
+                    color: var(--highlight-text);
                 }
 
                 &:hover {
@@ -248,7 +249,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 grid-area: 1 / 3 / 2 / 5;
 
                 .tech {
-                    color: var(--highlight-color-2);
+                    color: var(--highlight-text-2);
                 }
 
                 &:hover {
@@ -260,7 +261,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 grid-area: 2 / 3 / 3 / 5;
 
                 .tech {
-                    color: var(--highlight-color-3);
+                    color: var(--highlight-text-3);
                 }
 
                 &:hover {
@@ -272,7 +273,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 grid-area: 3 / 3 / 5 / 5;
 
                 .tech {
-                    color: var(--highlight-color);
+                    color: var(--highlight-text);
                 }
 
                 &:hover {
@@ -322,7 +323,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
                 grid-area: 1 / 5 / 5 / 7;
 
                 .tech {
-                    color: var(--highlight-color-5);
+                    color: var(--highlight-text-5);
                 }
 
                 &:hover {

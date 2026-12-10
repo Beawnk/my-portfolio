@@ -3,18 +3,8 @@
 @font-face { font-family: 'Inter-SemiBold'; src: url('../fonts/Inter-SemiBold.woff2') format('woff2'); font-display: swap; }
 @font-face { font-family: 'Inter-Light'; src: url('../fonts/Inter-Light.woff2') format('woff2'); font-display: swap; }
 
+/* colors live in theme.scss (dark and light) */
 :root {
-    /* colors  */
-    --background-color: #191919;
-    --text-color: #FFFFFF;
-    --link-color: #D1F4E1;
-    --highlight-color: #FCEEB5;
-    --highlight-color-2: #B5E0F3;
-    --highlight-color-3: #F8C8DC;
-    --highlight-color-4: #D1F4E1;
-    --highlight-color-5: #E6DAF7;
-    --dark-color: #252525;
-
     /* fonts */
     --font-family-regular: 'Inter-Regular', system-ui, sans-serif;
     --font-family-bold: 'Inter-Bold', system-ui, sans-serif;
@@ -44,17 +34,6 @@
     --title-margin: 50px;
 
     --transition: all 0.3s ease-in-out;
-}
-
-.light-theme {
-    --background-color: #FFFFFF;
-    --text-color: #191919;
-    --dark-color: #f3f3f3;
-    --link-color: #D1F4E1;
-    --highlight-color: #FCEEB5;
-    --highlight-color-2: #B5E0F3;
-    --highlight-color-3: #F8C8DC;
-    --highlight-color-4: #F8C8DC;
 }
 
 * {

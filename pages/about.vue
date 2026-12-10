@@ -73,7 +73,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
     h1, h2 {
         margin-bottom: 50px;
         text-align: center;
-        color: var(--highlight-color-2);
+        color: var(--highlight-title-2);
     }
 
     .grid {
@@ -98,6 +98,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
         grid-column: span 3;
         padding: 50px;
         background-color: var(--dark-color);
+        box-shadow: var(--card-shadow);
         border-radius: var(--border-radius);
         color: var(--text-color);
         font-size: var(--text-medium);
@@ -124,7 +125,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
         }
 
         :deep(strong) {
-            color: var(--highlight-color-3);
+            color: var(--highlight-text-3);
         }
     }
     
@@ -158,7 +159,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
             content: '';
             position: absolute;
             width: 3px;
-            background-color: var(--highlight-color-2);
+            background-color: var(--highlight-text-2);
             opacity: 0.3;
             top: 0;
             bottom: 0;
@@ -186,7 +187,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
             width: 15px;
             height: 15px;
             right: -7px;
-            background-color: var(--highlight-color-2);
+            background-color: var(--highlight-text-2);
             top: 25px;
             border-radius: 50%;
             z-index: 1;
@@ -231,12 +232,13 @@ useAnimateOnScroll('.fade-in-on-scroll');
     .timeline-content {
         padding: 20px 30px;
         background-color: var(--dark-color);
+        box-shadow: var(--card-shadow);
         border-radius: var(--border-radius);
         position: relative;
         z-index: 2;
 
         h3 {
-            color: var(--highlight-color-3);
+            color: var(--highlight-text-3);
             font-size: var(--text-large);
             margin-bottom: 10px;
         }

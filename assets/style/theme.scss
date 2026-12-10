@@ -1,0 +1,104 @@
+// Colors by role, for the dark (default) and light themes.
+//
+// Which theme is shown:
+// 1. <html data-theme="light|dark">, written by the server from the "theme" cookie
+//    (the visitor's choice, see composables/useTheme.js);
+// 2. without a choice, the operating system theme (prefers-color-scheme).
+//
+// Roles:
+// --background-color      page background
+// --text-color            regular text
+// --dark-color            surface of cards, menu and form (name kept from before the themes)
+// --card-shadow           shadow under those surfaces
+// --highlight-color[-N]   pastel blocks and hover backgrounds (same in both themes)
+// --highlight-title[-N]   colored large headings, 24px+ bold (the pastel in dark; in light the
+//                         lightest shade that keeps 3:1, the WCAG minimum for large text)
+// --highlight-text[-N]    colored small text and input borders (the pastel in dark; in light
+//                         the lightest shade that keeps 4.5:1)
+// --on-highlight-color    text placed on top of a pastel
+// --show-in-dark/light    display value for elements that only appear in one theme
+
+:root {
+    color-scheme: dark;
+
+    --background-color: #191919;
+    --text-color: #FFFFFF;
+    --dark-color: #252525;
+    --card-shadow: none;
+
+    --highlight-color: #FCEEB5;
+    --highlight-color-2: #B5E0F3;
+    --highlight-color-3: #F8C8DC;
+    --highlight-color-4: #D1F4E1;
+    --highlight-color-5: #E6DAF7;
+
+    --highlight-title: #FCEEB5;
+    --highlight-title-2: #B5E0F3;
+    --highlight-title-3: #F8C8DC;
+    --highlight-title-4: #D1F4E1;
+    --highlight-title-5: #E6DAF7;
+
+    --highlight-text: #FCEEB5;
+    --highlight-text-2: #B5E0F3;
+    --highlight-text-3: #F8C8DC;
+    --highlight-text-4: #D1F4E1;
+    --highlight-text-5: #E6DAF7;
+
+    --on-highlight-color: #191919;
+
+    --show-in-dark: inline-flex;
+    --show-in-light: none;
+}
+
+// "Papel": warm off-white page, white cards with a soft shadow, same pastel blocks.
+@mixin light-theme {
+    color-scheme: light;
+
+    --background-color: #FAF7F2;
+    --text-color: #1F1B24;
+    --dark-color: #FFFFFF;
+    --card-shadow: 0 2px 10px rgba(60, 40, 20, .07);
+
+    --highlight-title: #BD811B;
+    --highlight-title-2: #3896C0;
+    --highlight-title-3: #D46A96;
+    --highlight-title-4: #2EA062;
+    --highlight-title-5: #A17AD8;
+
+    --highlight-text: #9B6508;
+    --highlight-text-2: #2C7899;
+    --highlight-text-3: #C63A75;
+    --highlight-text-4: #257F4E;
+    --highlight-text-5: #8856CE;
+
+    --on-highlight-color: #1F1B24;
+
+    --show-in-dark: none;
+    --show-in-light: inline-flex;
+}
+
+:root[data-theme="light"] {
+    @include light-theme;
+}
+
+@media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+        @include light-theme;
+    }
+}
+
+// Added by useTheme() for a moment while the theme changes, so colors fade instead
+// of jumping. It also overrides the site's own transitions (menu, buttons, links),
+// so everything changes together.
+.theme-transition,
+.theme-transition *,
+.theme-transition *::before,
+.theme-transition *::after {
+    transition: background-color .3s ease, color .3s ease, border-color .3s ease,
+        box-shadow .3s ease, fill .3s ease, stroke .3s ease !important;
+
+    // "Reduce motion": the switch is instant for every element
+    @media (prefers-reduced-motion: reduce) {
+        transition: none !important;
+    }
+}

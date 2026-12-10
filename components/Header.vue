@@ -69,6 +69,7 @@ onClickOutside(header, () => {
 
     .container {
         background-color: var(--dark-color);
+        box-shadow: var(--card-shadow);
         border-radius: 0 0 var(--border-radius) var(--border-radius);
         overflow: hidden;
         // position: relative;
@@ -97,9 +98,9 @@ onClickOutside(header, () => {
                 transition: all 0.3s ease-in-out;
                 transform-origin: center;
 
-                &:nth-child(1) { background-color: var(--highlight-color-3); }
-                &:nth-child(2) { background-color: var(--highlight-color-2); }
-                &:nth-child(3) { background-color: var(--highlight-color); }
+                &:nth-child(1) { background-color: var(--highlight-text-3); }
+                &:nth-child(2) { background-color: var(--highlight-text-2); }
+                &:nth-child(3) { background-color: var(--highlight-text); }
             }
         }
 
@@ -151,7 +152,7 @@ onClickOutside(header, () => {
                     }
 
                     a {
-                        color: var(--background-color);
+                        color: var(--on-highlight-color);
                     }
                 }
 

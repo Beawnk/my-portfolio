@@ -58,6 +58,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
 
         padding: 100px;
         background-color: var(--dark-color);
+        box-shadow: var(--card-shadow);
         @include v.media('1440px') {
             padding: 80px;
         }
@@ -78,7 +79,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
         }
         .name {
             display: block;
-            color: var(--highlight-color-3);
+            color: var(--highlight-title-3);
             margin-bottom: 60px;
 
             @include v.media('700px') {

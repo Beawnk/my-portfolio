@@ -17,6 +17,9 @@
   "language": {
     "switch": "PT, switch language to Portuguese"
   },
+  "theme": {
+    "toggle": "Toggle light and dark theme"
+  },
   "about": {
     "title": "About Me",
     "timeline": "My Journey"

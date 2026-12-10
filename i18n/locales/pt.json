@@ -17,6 +17,9 @@
   "language": {
     "switch": "EN, mudar o idioma para inglês"
   },
+  "theme": {
+    "toggle": "Alternar entre tema claro e escuro"
+  },
   "about": {
     "title": "Sobre mim",
     "timeline": "Minha trajetória"

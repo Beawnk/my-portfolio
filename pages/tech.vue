@@ -37,7 +37,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
     h1 {
         margin-bottom: 50px;
         text-align: center;
-        color: var(--highlight-color-3);
+        color: var(--highlight-title-3);
 
         @include v.media('700px') {
             margin-bottom: 30px;
@@ -68,6 +68,7 @@ useAnimateOnScroll('.fade-in-on-scroll');
             text-align: center;
             padding: 30px;
             background-color: var(--dark-color);
+            box-shadow: var(--card-shadow);
             border-radius: var(--border-radius);
 
             .tech-image {

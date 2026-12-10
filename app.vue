@@ -1,6 +1,7 @@
 <template>
   <div id="app" class="">
     <Header />
+    <ThemeButton />
     <TranslateButton />
     <main>
       <NuxtPage />
@@ -14,10 +15,27 @@ const { public: { siteUrl } } = useRuntimeConfig()
 // lang="pt-BR"/"en-US", canonical and hreflang links, og:locale
 const i18nHead = useLocaleHead()
 
+// Saved theme choice, written on <html> by the server so the page never flashes
+// in the wrong theme. Without a choice there is no attribute and the CSS follows the system.
+const { preference } = useTheme()
+const savedTheme = computed(() => (THEMES.includes(preference.value) ? preference.value : undefined))
+
+// Browser bar color on phones, matching the page background of each theme
+const THEME_COLORS = { light: '#FAF7F2', dark: '#191919' }
+const themeColorMeta = computed(() => {
+  if (savedTheme.value) return [{ key: 'theme-color', name: 'theme-color', content: THEME_COLORS[savedTheme.value] }]
+  return Object.entries(THEME_COLORS).map(([theme, color]) => ({
+    key: `theme-color-${theme}`,
+    name: 'theme-color',
+    content: color,
+    media: `(prefers-color-scheme: ${theme})`,
+  }))
+})
+
 useHead(() => ({
-  htmlAttrs: { lang: i18nHead.value.htmlAttrs?.lang },
+  htmlAttrs: { lang: i18nHead.value.htmlAttrs?.lang, 'data-theme': savedTheme.value },
   link: [...(i18nHead.value.link || [])],
-  meta: [...(i18nHead.value.meta || [])],
+  meta: [...(i18nHead.value.meta || []), ...themeColorMeta.value],
 }))
 
 useSeoMeta({
@@ -61,7 +79,7 @@ useSeoMeta({
   padding: 20px;
   border-radius: var(--border-radius);
   background-color: var(--highlight-color);
-  color: var(--background-color);
+  color: var(--on-highlight-color);
   font-size: var(--text-small);
   font-family: var(--font-family-semi-bold);
   border: none;
