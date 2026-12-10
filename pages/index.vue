@@ -9,10 +9,10 @@
             <p>{{ t('home.description') }}</p>
         </div>
         <div class="picture item fade-in-on-scroll" style="--animation-delay: 0.3s;">
-            <img src="/assets/images/perfil.jpg" :alt="t('home.photoAlt')">
+            <img src="/images/perfil.jpg" :alt="t('home.photoAlt')">
         </div>
         <div class="emote item fade-in-on-scroll" style="--animation-delay: 0.5s;">
-            <img src="/assets/images/icons/waving-hand.png" alt="">
+            <img src="/images/icons/waving-hand.png" alt="">
         </div>
         <div class="color-1 item fade-in-on-scroll" style="--animation-delay: 0.7s;"></div>
         <div class="color-2 item fade-in-on-scroll" style="--animation-delay: 0.9s;"></div>

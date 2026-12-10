@@ -2,7 +2,9 @@
   <div id="app" class="">
     <Header />
     <TranslateButton />
-    <NuxtPage />
+    <main>
+      <NuxtPage />
+    </main>
   </div>
 </template>
 
